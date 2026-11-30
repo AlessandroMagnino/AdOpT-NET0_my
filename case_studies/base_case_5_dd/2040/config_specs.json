@@ -14,7 +14,7 @@
     },
     "emission_limit": {
       "description": "emission limit to be enforced if objective function is costs_emissionlimit",
-      "value": 52737651.562266335
+      "value": 52737651.562266305
     },
     "pareto_points": {
       "description": "Number of Pareto points.",
@@ -42,7 +42,7 @@
     },
     "mipgap": {
       "description": "MIP gap to be used by the solver.",
-      "value": 0.01
+      "value": 0.001
     },
     "threads": {
       "description": "Number of threads to be used by the solver (0 = all available cores).",
