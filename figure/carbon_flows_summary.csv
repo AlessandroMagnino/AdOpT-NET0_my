@@ -1,0 +1,10 @@
+side,category,MtC_per_year
+source,Fossil carbon,7.4692285123547
+source,Biogenic carbon,13.066931935016328
+source,Recycled carbon,0.905934065934066
+source,Atmospheric carbon,9.597716317652463
+destination,Ethylene,8.383714285714285
+destination,Propylene,7.088840938584389
+destination,Methanol,0.4237499999999999
+destination,By-products,3.199461113516645
+destination,CO2 to storage,9.272727272727272

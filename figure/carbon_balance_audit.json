@@ -1,0 +1,18 @@
+{
+  "h5_placeholder_year": "2022",
+  "interpreted_scenario_year": 2050,
+  "annual_weight_hours": 8760,
+  "carbon_source_MtC_per_year": 31.03981083095756,
+  "carbon_destination_MtC_per_year": 28.368493610542593,
+  "unreconciled_difference_MtC_per_year": 2.6713172204149664,
+  "difference_percent_of_sources": 8.606100194884975,
+  "notes": [
+    "Not a closed elemental carbon balance; no automatic residual flow is fabricated.",
+    "CO2 exported from the system is treated as CO2 to storage per the 2050 model setup.",
+    "DAC source is specifically CO2 captured by DAC, not total captured CO2.",
+    "Final ethylene/propylene/methanol use demand, plus any export outside the region.",
+    "CO2 from biomass/MPW, fossil process emissions and upstream electricity emissions are not inferred as physical destinations.",
+    "Carbon coefficients for naphtha, biomass, MPW and cracking byproducts are preliminary.",
+    "Verify scenario year and whether exported propylene is a final product in study accounting."
+  ]
+}

@@ -1,0 +1,14 @@
+side,group,carrier,field,annual_mass_Mt,carbon_fraction,annual_carbon_MtC,coefficient_basis
+source,Fossil carbon,naphtha,import,8.78732765344049,0.85,7.469228505424416,provisional assumption: fossil naphtha
+source,Fossil carbon,methane,import,9.240377913527498e-09,0.75,6.930283435145623e-09,stoichiometric CH4 (pure species)
+source,Biogenic carbon,naphtha_bio,import,0.8099999677709342,0.85,0.688499972605294,provisional assumption: biogenic naphtha
+source,Biogenic carbon,methane_bio,import,16.06204794988138,0.75,12.046535962411035,stoichiometric CH4 (pure biomethane assumption)
+source,Biogenic carbon,biomass,import,0.6637919999999999,0.5,0.33189599999999997,provisional assumption: dry woody biomass
+source,Recycled carbon,MPW,import,1.1324175824175824,0.8,0.905934065934066,provisional assumption: mixed plastic waste
+destination,Ethylene,ethylene,demand,9.781,0.8571428571428571,8.383714285714285,stoichiometric C2H4
+destination,Propylene,propylene,demand,5.11,0.8571428571428571,4.38,stoichiometric C3H6
+destination,Propylene,propylene,export,3.160314428348454,0.8571428571428571,2.7088409385843892,stoichiometric C3H6
+destination,Methanol,methanol,demand,1.1299999999999997,0.375,0.4237499999999999,stoichiometric CH3OH
+destination,By-products,cracking_byproducts,export,3.7640718982548766,0.85,3.199461113516645,provisional proxy: mixed cracking by-products
+destination,CO2 to storage,CO2,export,34.0,0.2727272727272727,9.272727272727272,stoichiometric CO2
+source,Atmospheric carbon,CO2 (DAC only),DAC_Adsorption*/CO2captured_output,35.19162649805903,0.2727272727272727,9.597716317652463,DAC capture from atmosphere; do not sum all CO2captured
