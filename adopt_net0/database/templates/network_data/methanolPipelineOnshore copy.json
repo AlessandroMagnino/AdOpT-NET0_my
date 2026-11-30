@@ -1,0 +1,47 @@
+{
+  "network_type": "fluid",
+  "size_is_int": 0,
+  "capex_defined_per_arc": 0,
+  "size_max_defined_per_arc": 0,
+  "decommission": "impossible",
+  "size_min": 0,
+  "size_max": 1000,
+  "Economics": {
+    "comment": "CAPEX coefficients are in EUR, EUR/(t/h) or EUR/(t/h)/km, opex_variable in EUR/t/km total output, opex_fixed in % of up-front CAPEX",
+    "gamma1": 0,
+    "gamma2": 0,
+    "gamma3": 0,
+    "gamma4": 20000,
+    "opex_variable": 0.026,
+    "opex_fixed": 0,
+    "discount_rate": 0.1,
+    "lifetime": 30,
+    "decommission_cost": 0
+  },
+  "Performance": {
+    "carrier": "methanol",
+    "bidirectional_network": 0,
+    "bidirectional_network_precise": 0,
+    "loss": 1.25E-3,
+    "min_transport": 0,
+    "loss2emissions": 0,
+    "emissionfactor": 0,
+    "energyconsumption": {
+      "electricity": {
+        "cons_model": 2,
+        "p": 40,
+        "c": 0.00398,
+        "T": 300,
+        "eta": 0.65,
+        "gam": 1.405,
+        "LHV": 33.32
+      }
+    }
+  },
+  "Units": {
+    "size": "tonne/hr",
+    "transport_carrier": {
+      "methanol_transported": "tonne/hr"
+    }
+  }
+}

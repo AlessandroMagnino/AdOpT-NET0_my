@@ -4,7 +4,7 @@ source,Fossil carbon,methane,import,9.240377913527498e-09,0.75,6.930283435145623
 source,Biogenic carbon,naphtha_bio,import,0.8099999677709342,0.85,0.688499972605294,provisional assumption: biogenic naphtha
 source,Biogenic carbon,methane_bio,import,16.06204794988138,0.75,12.046535962411035,stoichiometric CH4 (pure biomethane assumption)
 source,Biogenic carbon,biomass,import,0.6637919999999999,0.5,0.33189599999999997,provisional assumption: dry woody biomass
-source,Recycled carbon,MPW,import,1.1324175824175824,0.8,0.905934065934066,provisional assumption: mixed plastic waste
+source,Recycled carbon,MPW,import,1.1324175824175824,0.7,0.7926923076923076,provisional assumption: mixed plastic waste
 destination,Ethylene,ethylene,demand,9.781,0.8571428571428571,8.383714285714285,stoichiometric C2H4
 destination,Propylene,propylene,demand,5.11,0.8571428571428571,4.38,stoichiometric C3H6
 destination,Propylene,propylene,export,3.160314428348454,0.8571428571428571,2.7088409385843892,stoichiometric C3H6
