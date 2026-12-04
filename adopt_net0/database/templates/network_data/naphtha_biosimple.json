@@ -30,7 +30,7 @@
   "Units": {
     "size": "tonne/h",
     "transport_carrier": {
-      "MPW": "tonne/h"
+      "naphtha_bio": "tonne/h"
     }
   }
 }
