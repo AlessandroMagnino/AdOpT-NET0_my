@@ -14,7 +14,7 @@
     },
     "emission_limit": {
       "description": "emission limit to be enforced if objective function is costs_emissionlimit",
-      "value": 52875395.56361726
+      "value": 52138005.75849241
     },
     "pareto_points": {
       "description": "Number of Pareto points.",
