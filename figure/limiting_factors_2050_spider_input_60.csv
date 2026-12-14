@@ -1,0 +1,39 @@
+factor,region,utilisation,resolution
+Grid connection capacity,BEL1,0.42871406786737337,Cluster-level capacity
+Grid connection capacity,BEL2,0.4314147774354133,Cluster-level capacity
+Grid connection capacity,DE,0.09478462968927102,Cluster-level capacity
+Grid connection capacity,NL1,0.5758840388702867,Cluster-level capacity
+Grid connection capacity,NL2,0.8224508457122626,Cluster-level capacity
+Grid connection capacity,NL3,0.13197638954107663,Cluster-level capacity
+Grid connection capacity,NL4,0.20987212311001743,Cluster-level capacity
+Biomass,BEL1,1.0000004163384681,Country-level availability repeated across clusters
+Biomass,BEL2,1.0000004163384681,Country-level availability repeated across clusters
+Biomass,DE,1.0000000000000002,Country-level availability repeated across clusters
+Biomass,NL1,0.9999999999999999,Country-level availability repeated across clusters
+Biomass,NL2,0.9999999999999999,Country-level availability repeated across clusters
+Biomass,NL3,0.9999999999999999,Country-level availability repeated across clusters
+Biomass,NL4,0.9999999999999999,Country-level availability repeated across clusters
+MPW,BEL1,1.0000000000000002,Country-level availability repeated across clusters
+MPW,BEL2,1.0000000000000002,Country-level availability repeated across clusters
+MPW,DE,0.9999999999999997,Country-level availability repeated across clusters
+MPW,NL1,0.9999999999999999,Country-level availability repeated across clusters
+MPW,NL2,0.9999999999999999,Country-level availability repeated across clusters
+MPW,NL3,0.9999999999999999,Country-level availability repeated across clusters
+MPW,NL4,0.9999999999999999,Country-level availability repeated across clusters
+Bionaphtha,BEL1,1.0,Country-level availability repeated across clusters
+Bionaphtha,BEL2,1.0,Country-level availability repeated across clusters
+Bionaphtha,DE,1.0000000000000002,Country-level availability repeated across clusters
+Bionaphtha,NL1,1.0,Country-level availability repeated across clusters
+Bionaphtha,NL2,1.0,Country-level availability repeated across clusters
+Bionaphtha,NL3,1.0,Country-level availability repeated across clusters
+Bionaphtha,NL4,1.0,Country-level availability repeated across clusters
+Biomethane,BEL1,0.8504826122443628,Country-level availability repeated across clusters
+Biomethane,BEL2,0.8504826122443628,Country-level availability repeated across clusters
+Biomethane,DE,0.9726027397260277,Country-level availability repeated across clusters
+Biomethane,NL1,0.9916665181926745,Country-level availability repeated across clusters
+Biomethane,NL2,0.9916665181926745,Country-level availability repeated across clusters
+Biomethane,NL3,0.9916665181926745,Country-level availability repeated across clusters
+Biomethane,NL4,0.9916665181926745,Country-level availability repeated across clusters
+CO$_2$ export capacity,BEL1,0.7148314525264177,Export-node capacity
+CO$_2$ export capacity,NL1,0.4311761615905718,Export-node capacity
+CO$_2$ export capacity,NL4,0.979696935973633,Export-node capacity
